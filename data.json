@@ -416,28 +416,18 @@
   },
   "publications": [
     {
-      "subsectionId": "submitted",
-      "subsectionTitle": "Submitted / Under Review",
+      "subsectionId": "accepted",
+      "subsectionTitle": "Accepted Publications",
       "papers": [
-        {
-          "id": "ecg-segmentation",
-          "title": "Beat-by-Beat Lead-Aware ECG Segmentation and Multi-Class Cardiac Disease Classification",
-          "authorsHtml": "<strong>Md. Moinul Islam</strong>, Sadia Sultana Chowa, Md. Zahid Hasan, and Sami Azam",
-          "venueHtml": "<i class=\"fas fa-journal-whills\"></i> Submitted / Under Review, 2025",
-          "thumbnail": "",
-          "links": [],
-          "abstractHtml": "This study proposes a beat-by-beat lead-aware ECG segmentation approach coupled with multi-class cardiac disease classification. Our method addresses the challenge of accurate ECG signal analysis by incorporating lead-specific information into the segmentation process, enabling more precise identification of cardiac waveforms and improving automated cardiac diagnostics through fine-grained signal analysis.",
-          "bibtex": "@article{islam2025ecg,\n  title     = {Beat-by-Beat Lead-Aware ECG Segmentation and Multi-Class Cardiac Disease Classification},\n  author    = {Md. Moinul Islam and others},\n  year      = {2025},\n  note      = {Submitted}\n}"
-        },
         {
           "id": "ikdefl-ear",
           "title": "IKDEFL: An Independent Knowledge Distillation Enhanced Federated Learning Framework for Ear Disease Detection",
           "authorsHtml": "<strong>Md. Moinul Islam</strong>, Ashabori Mayurakkhi, Rokeya Unzum Shekha, Md. Zahid Hasan, Md Jamil Istiaq, and Dewan Aminul Islam.",
-          "venueHtml": "<i class=\"fas fa-journal-whills\"></i> Under Review, 2026",
+          "venueHtml": "<i class=\"fas fa-check-circle\" aria-hidden=\"true\"></i> Accepted · COMPAS 2026 (International)",
           "thumbnail": "",
           "links": [],
           "abstractHtml": "IKDEFL introduces an independent knowledge distillation enhanced federated learning framework for ear disease detection. By combining federated learning with independent knowledge distillation across distributed clients, the framework trains efficient and accurate diagnostic models while keeping patient data local and privacy preserved.",
-          "bibtex": "@article{islam2025ikdefl,\n  title     = {IKDEFL: An Independent Knowledge Distillation Enhanced Federated Learning Framework for Ear Disease Detection},\n  author    = {Md. Moinul Islam and others},\n  year      = {2025},\n  note      = {Submitted}\n}"
+          "bibtex": "@unpublished{islam2026ikdefl,\n  title  = {{IKDEFL}: An Independent Knowledge Distillation Enhanced Federated Learning Framework for Ear Disease Detection},\n  author = {Islam, Md. Moinul and Mayurakkhi, Ashabori and Shekha, Rokeya Unzum and Hasan, Md. Zahid and Istiaq, Md Jamil and Islam, Dewan Aminul},\n  year   = {2026},\n  note   = {Accepted at COMPAS 2026; publication details pending}\n}"
         }
       ]
     },
@@ -446,24 +436,54 @@
       "subsectionTitle": "Research in Progress",
       "papers": [
         {
-          "id": "coughscreen-bd",
-          "title": "CoughScreen-BD: A Non-Invasive Acoustic Deep Learning Framework",
-          "authorsHtml": "<strong>Md. Moinul Islam</strong>, et al.",
-          "venueHtml": "<i class=\"fas fa-flask\"></i> Ongoing, 2025",
+          "id": "ecg-segmentation",
+          "title": "Beat-by-Beat, Lead-aware ECG Segmentation and Subject-independent Myocardial Infarction Detection",
+          "authorsHtml": "",
+          "venueHtml": "<i class=\"fas fa-flask\" aria-hidden=\"true\"></i> Research in Progress · 2026",
           "thumbnail": "",
           "links": [],
-          "abstractHtml": "CoughScreen-BD is an ongoing project developing a non-invasive acoustic deep learning framework for respiratory health screening from cough sounds. The work targets low-cost, accessible screening suited to resource-constrained clinical settings.",
-          "bibtex": "@article{islam2025coughscreen,\n  title     = {CoughScreen-BD: A Non-Invasive Acoustic Deep Learning Framework},\n  author    = {Md. Moinul Islam and others},\n  year      = {2025},\n  note      = {Ongoing}\n}"
+          "abstractHtml": "",
+          "bibtex": ""
         },
         {
           "id": "xvqa-endoscopy",
           "title": "Clinically Explainable Visual Question Answering (X-VQA) for Gastrointestinal Endoscopy",
-          "authorsHtml": "<strong>Md. Moinul Islam</strong>, et al.",
-          "venueHtml": "<i class=\"fas fa-flask\"></i> Ongoing, 2025",
+          "authorsHtml": "",
+          "venueHtml": "<i class=\"fas fa-flask\" aria-hidden=\"true\"></i> Research in Progress · 2026",
           "thumbnail": "",
           "links": [],
           "abstractHtml": "This work presents X-VQA, a clinically explainable Visual Question Answering framework designed specifically for gastrointestinal endoscopy. The system integrates visual and textual reasoning to provide interpretable diagnostic support, addressing the critical need for transparency in AI-assisted medical diagnosis.",
-          "bibtex": "@article{islam2025xvqa,\n  title     = {Clinically Explainable Visual Question Answering (X-VQA) for Gastrointestinal Endoscopy},\n  author    = {Md. Moinul Islam and others},\n  year      = {2025},\n  note      = {Ongoing}\n}"
+          "bibtex": ""
+        },
+        {
+          "id": "physics-informed-gearbox",
+          "title": "Physics-Informed Gearbox Fault Diagnosis Using Deep Learning and a Digital Twin Framework",
+          "authorsHtml": "",
+          "venueHtml": "<i class=\"fas fa-flask\" aria-hidden=\"true\"></i> Research in Progress · 2026",
+          "thumbnail": "",
+          "links": [],
+          "abstractHtml": "",
+          "bibtex": ""
+        },
+        {
+          "id": "clingastrovqa",
+          "title": "ClinGastroVQA™: An explainable multimodal AI system for gastrointestinal endoscopy analysis and clinical decision support",
+          "authorsHtml": "",
+          "venueHtml": "<i class=\"fas fa-flask\" aria-hidden=\"true\"></i> Research in Progress · 2026",
+          "thumbnail": "",
+          "links": [],
+          "abstractHtml": "",
+          "bibtex": ""
+        },
+        {
+          "id": "coughscreen-bd",
+          "title": "CoughScreen-BD: A Non-Invasive Acoustic Deep Learning Framework for cough-based disease screening",
+          "authorsHtml": "",
+          "venueHtml": "<i class=\"fas fa-flask\" aria-hidden=\"true\"></i> Research in Progress · 2026",
+          "thumbnail": "",
+          "links": [],
+          "abstractHtml": "CoughScreen-BD is an ongoing project developing a non-invasive acoustic deep learning framework for respiratory health screening from cough sounds. The work targets low-cost, accessible screening suited to resource-constrained clinical settings.",
+          "bibtex": ""
         }
       ]
     }
