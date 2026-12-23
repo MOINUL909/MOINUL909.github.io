@@ -416,18 +416,29 @@
   },
   "publications": [
     {
-      "subsectionId": "accepted",
-      "subsectionTitle": "Accepted Publications",
+      "subsectionId": "published",
+      "subsectionTitle": "Published Conference Papers",
       "papers": [
         {
           "id": "ikdefl-ear",
           "title": "IKDEFL: An Independent Knowledge Distillation Enhanced Federated Learning Framework for Ear Disease Detection",
           "authorsHtml": "<strong>Md. Moinul Islam</strong>, Ashabori Mayurakkhi, Rokeya Unzum Shekha, Md. Zahid Hasan, Md Jamil Istiaq, and Dewan Aminul Islam.",
-          "venueHtml": "<i class=\"fas fa-check-circle\" aria-hidden=\"true\"></i> Accepted · COMPAS 2026 (International)",
+          "venueHtml": "<i class=\"fas fa-check-circle\" aria-hidden=\"true\"></i> Published · 2026 IEEE 3rd International Conference on Computing, Applications and Systems (COMPAS) · pp. 1–6",
           "thumbnail": "",
-          "links": [],
-          "abstractHtml": "IKDEFL introduces an independent knowledge distillation enhanced federated learning framework for ear disease detection. By combining federated learning with independent knowledge distillation across distributed clients, the framework trains efficient and accurate diagnostic models while keeping patient data local and privacy preserved.",
-          "bibtex": "@unpublished{islam2026ikdefl,\n  title  = {{IKDEFL}: An Independent Knowledge Distillation Enhanced Federated Learning Framework for Ear Disease Detection},\n  author = {Islam, Md. Moinul and Mayurakkhi, Ashabori and Shekha, Rokeya Unzum and Hasan, Md. Zahid and Istiaq, Md Jamil and Islam, Dewan Aminul},\n  year   = {2026},\n  note   = {Accepted at COMPAS 2026; publication details pending}\n}"
+          "links": [
+            {
+              "href": "https://ieeexplore.ieee.org/document/11834121",
+              "label": "IEEE Xplore",
+              "icon": "fas fa-external-link-alt"
+            },
+            {
+              "href": "https://doi.org/10.1109/COMPAS72317.2026.11834121",
+              "label": "DOI",
+              "icon": "fas fa-link"
+            }
+          ],
+          "abstractHtml": "",
+          "bibtex": "@INPROCEEDINGS{11834121,\n  author={Islam, Md. Moinul and Mayurakkhi, Ashabori and Shekha, Rokeya Unzum and Hasan, Md Zahid and Istiaq, Md Jamil and Islam, Dewan Aminul},\n  booktitle={2026 IEEE 3rd International Conference on Computing, Applications and Systems (COMPAS)},\n  title={IKDEFL: An Independent Knowledge Distillation Enhanced Federated Learning Framework for Ear Disease Detection},\n  year={2026},\n  volume={},\n  number={},\n  pages={1-6},\n  keywords={Modeling;Federated learning;Training;Accuracy;Printing;Labeling;Media;Ear;Floors;Learning (artificial intelligence);Federated Learning;Knowledge Distillation;Ear Disease Detection;Otoscopic Images;CNN;Non-IID Data;Negative Result;Model Efficiency},\n  doi={10.1109/COMPAS72317.2026.11834121}}"
         }
       ]
     },
