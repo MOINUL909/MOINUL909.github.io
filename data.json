@@ -423,7 +423,7 @@
           "id": "ikdefl-ear",
           "title": "IKDEFL: An Independent Knowledge Distillation Enhanced Federated Learning Framework for Ear Disease Detection",
           "authorsHtml": "<strong>Md. Moinul Islam</strong>, Ashabori Mayurakkhi, Rokeya Unzum Shekha, Md. Zahid Hasan, Md Jamil Istiaq, and Dewan Aminul Islam.",
-          "venueHtml": "<i class=\"fas fa-check-circle\" aria-hidden=\"true\"></i> Published · 2026 IEEE 3rd International Conference on Computing, Applications and Systems (COMPAS) · pp. 1–6",
+          "venueHtml": "<i class=\"fas fa-check-circle\" aria-hidden=\"true\"></i> Published · 2026 IEEE 3rd International Conference on Computing, Applications and Systems (COMPAS) · pp. 1–6 · Added to IEEE Xplore: 22 December 2026",
           "thumbnail": "",
           "links": [
             {
@@ -437,7 +437,7 @@
               "icon": "fas fa-link"
             }
           ],
-          "abstractHtml": "",
+          "abstractHtml": "Ear disease affects billions of people, and deep networks now read otoscopic images accurately when the images can all be gathered in one place. That condition is the problem: otoscopic images are patient data, and hospitals often cannot pool them. Federated learning exists for exactly this situation, but as far as we can tell nobody has tried it on otoscopic ear-disease classification. This paper does. We split a balanced five-class otoscopic dataset across five simulated hospitals with a non-IID Dirichlet partition and compare standard FedAvg, multi-teacher knowledge distillation (FL-MTKD), and an independent-distillation ensemble (IKDEFL) merging per-client students through accuracy-weighted soft voting (AVSEM). Every network trains from scratch and every number is averaged over five random partitions. Plain FedAvg reaches 89.64 ± 3.13% accuracy and beats both distilled frameworks (FL-MTKD 82.44 ± 5.02%, IKDEFL 81.60 ± 3.61%) on all five partitions, a paired margin of 8.04 points. A component ablation, efficiency breakdown, per-client fairness numbers, the learned AVSEM weights, and Grad-CAM maps converge on one explanation: errors sit in three visually similar membrane-surface classes, and AVSEM ends up trusting only the two best-resourced clients. We report this as a negative result and a baseline, not an improvement.",
           "bibtex": "@INPROCEEDINGS{11834121,\n  author={Islam, Md. Moinul and Mayurakkhi, Ashabori and Shekha, Rokeya Unzum and Hasan, Md Zahid and Istiaq, Md Jamil and Islam, Dewan Aminul},\n  booktitle={2026 IEEE 3rd International Conference on Computing, Applications and Systems (COMPAS)},\n  title={IKDEFL: An Independent Knowledge Distillation Enhanced Federated Learning Framework for Ear Disease Detection},\n  year={2026},\n  volume={},\n  number={},\n  pages={1-6},\n  keywords={Modeling;Federated learning;Training;Accuracy;Printing;Labeling;Media;Ear;Floors;Learning (artificial intelligence);Federated Learning;Knowledge Distillation;Ear Disease Detection;Otoscopic Images;CNN;Non-IID Data;Negative Result;Model Efficiency},\n  doi={10.1109/COMPAS72317.2026.11834121}}"
         }
       ]
