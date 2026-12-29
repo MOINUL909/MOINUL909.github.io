@@ -66,6 +66,24 @@
       "icon": "bx bxl-linkedin"
     },
     {
+      "type": "orcid",
+      "href": "https://orcid.org/0009-0008-6588-4448",
+      "title": "ORCID Profile",
+      "icon": "fab fa-orcid"
+    },
+    {
+      "type": "researchgate",
+      "href": "https://www.researchgate.net/profile/Mdmoinul-Islam-2",
+      "title": "ResearchGate Profile",
+      "icon": "fab fa-researchgate"
+    },
+    {
+      "type": "google-scholar",
+      "href": "https://scholar.google.com/citations?user=JGX2T14AAAAJ&hl=en",
+      "title": "Google Scholar Profile",
+      "icon": "fas fa-graduation-cap"
+    },
+    {
       "type": "website",
       "href": "https://moinul909.github.io/",
       "title": "Personal Website",
@@ -255,28 +273,28 @@
       "description": "Completed a four-year B.Sc. in Computer Science & Engineering (148 credits), graduating on 27 July 2026. Academic training covers information security, computer networks, IoT, operating systems, artificial intelligence, and data science. Research interests include Cyber Security, AI-driven Intrusion Detection, IoT Security, Data Privacy, Digital Health, Federated Learning, and Trustworthy AI.",
       "icon": "fas fa-university",
       "courses": [
-         "Information Security",
-      "Computer Networks",
-      "Computer Networks Lab",
-      "Data Communication",
-      "Embedded Systems and IoT",
-      "Operating Systems",
-      "Operating Systems Lab",
-      "Data Mining and Machine Learning",
-      "Data Mining and Machine Learning Lab",
-      "Artificial Intelligence",
-      "Natural Language Processing",
-      "Introduction to Data Science",
-      "Database Management System",
-      "Programming and Problem Solving",
-      "Object Oriented Programming",
-      "Data Structure",
-      "Algorithms",
-      "Discrete Mathematics",
-      "Computer Architecture and Organization",
-      "Software Engineering",
-      "Web Engineering",
-      "Statistics and Probability"
+        "Information Security",
+        "Computer Networks",
+        "Computer Networks Lab",
+        "Data Communication",
+        "Embedded Systems and IoT",
+        "Operating Systems",
+        "Operating Systems Lab",
+        "Data Mining and Machine Learning",
+        "Data Mining and Machine Learning Lab",
+        "Artificial Intelligence",
+        "Natural Language Processing",
+        "Introduction to Data Science",
+        "Database Management System",
+        "Programming and Problem Solving",
+        "Object Oriented Programming",
+        "Data Structure",
+        "Algorithms",
+        "Discrete Mathematics",
+        "Computer Architecture and Organization",
+        "Software Engineering",
+        "Web Engineering",
+        "Statistics and Probability"
       ]
     },
     {
@@ -288,9 +306,9 @@
       "cgpa": "5.00",
       "scale": "5.00",
       "description": "Science Background",
-      "icon": "fas fa-school"
-        "courses": [
-         "Physics",
+      "icon": "fas fa-school",
+      "courses": [
+        "Physics",
         "Chemistry",
         "Biology",
         "Higher Mathematics",
@@ -308,8 +326,8 @@
       "cgpa": "5.00",
       "scale": "5.00",
       "description": "Science Background",
-      "icon": "fas fa-school"
-       "courses": [
+      "icon": "fas fa-school",
+      "courses": [
         "Mathematics",
         "Higher Mathematics",
         "Physics",
@@ -323,7 +341,193 @@
       ]
     }
   ],
-        },
+  "skills": {
+    "programming": [
+      {
+        "name": "Python",
+        "level": 90,
+        "icon": "fab fa-python",
+        "color": "#3776AB"
+      },
+      {
+        "name": "Java",
+        "level": 75,
+        "icon": "fab fa-java",
+        "color": "#007396"
+      },
+      {
+        "name": "C/C++",
+        "level": 70,
+        "icon": "fas fa-code",
+        "color": "#00599C"
+      },
+      {
+        "name": "Dart",
+        "level": 65,
+        "icon": "fas fa-mobile-alt",
+        "color": "#0175C2"
+      },
+      {
+        "name": "MySQL",
+        "level": 75,
+        "icon": "fas fa-database",
+        "color": "#4479A1"
+      }
+    ],
+    "aiml": [
+      {
+        "name": "Machine Learning",
+        "level": 85,
+        "icon": "fas fa-brain"
+      },
+      {
+        "name": "Deep Learning",
+        "level": 85,
+        "icon": "fas fa-project-diagram"
+      },
+      {
+        "name": "Large Language Models (LLMs)",
+        "level": 75,
+        "icon": "fas fa-comment-dots"
+      },
+      {
+        "name": "Generative AI",
+        "level": 75,
+        "icon": "fas fa-magic"
+      },
+      {
+        "name": "Federated Learning",
+        "level": 80,
+        "icon": "fas fa-network-wired"
+      },
+      {
+        "name": "Vision Transformers",
+        "level": 80,
+        "icon": "fas fa-eye"
+      },
+      {
+        "name": "Natural Language Processing",
+        "level": 80,
+        "icon": "fas fa-language"
+      },
+      {
+        "name": "Computer Vision",
+        "level": 85,
+        "icon": "fas fa-eye"
+      },
+      {
+        "name": "Explainable AI",
+        "level": 80,
+        "icon": "fas fa-search"
+      }
+    ],
+    "tools": [
+      {
+        "name": "Anaconda",
+        "icon": "fas fa-snake"
+      },
+      {
+        "name": "Jupyter Notebook",
+        "icon": "fas fa-book"
+      },
+      {
+        "name": "Google Colab",
+        "icon": "fab fa-google"
+      },
+      {
+        "name": "Kaggle",
+        "icon": "fab fa-kaggle"
+      },
+      {
+        "name": "AWS",
+        "icon": "fab fa-aws"
+      },
+      {
+        "name": "Linux (Server Management & Security)",
+        "icon": "fab fa-linux"
+      },
+      {
+        "name": "PyTorch",
+        "icon": "fas fa-brain"
+      },
+      {
+        "name": "TensorFlow",
+        "icon": "fas fa-project-diagram"
+      },
+      {
+        "name": "Scikit-learn",
+        "icon": "fas fa-cogs"
+      },
+      {
+        "name": "Pandas",
+        "icon": "fas fa-table"
+      },
+      {
+        "name": "NumPy",
+        "icon": "fas fa-calculator"
+      },
+      {
+        "name": "GitHub",
+        "icon": "fab fa-github"
+      }
+    ],
+    "visualization": [
+      {
+        "name": "Matplotlib",
+        "icon": "fas fa-chart-bar"
+      },
+      {
+        "name": "Seaborn",
+        "icon": "fas fa-chart-area"
+      },
+      {
+        "name": "Plotly",
+        "icon": "fas fa-chart-line"
+      }
+    ],
+    "soft": [
+      {
+        "name": "Leadership",
+        "icon": "fas fa-users-cog"
+      },
+      {
+        "name": "Critical Thinking",
+        "icon": "fas fa-brain"
+      },
+      {
+        "name": "Emotional Intelligence",
+        "icon": "fas fa-heart"
+      },
+      {
+        "name": "Project Management",
+        "icon": "fas fa-tasks"
+      },
+      {
+        "name": "Effective Communication",
+        "icon": "fas fa-comments"
+      }
+    ],
+    "cybersecurity": [
+      {
+        "name": "Information Security (Coursework)",
+        "icon": "fas fa-shield-alt"
+      },
+      {
+        "name": "Computer Networks & Data Communication",
+        "icon": "fas fa-network-wired"
+      },
+      {
+        "name": "IoT Security & Intrusion Detection (Research)",
+        "icon": "fas fa-shield-alt"
+      },
+      {
+        "name": "IoT Malware Detection & Classification (Research)",
+        "icon": "fas fa-bug"
+      },
+      {
+        "name": "Data Privacy & Privacy-Preserving Learning",
+        "icon": "fas fa-user-shield"
+      },
       {
         "name": "Linux Server Management & Security (Training)",
         "icon": "fab fa-linux"
