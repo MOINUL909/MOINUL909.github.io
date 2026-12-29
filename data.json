@@ -1,43 +1,43 @@
 {
   "meta": {
-    "siteTitle": "Md. Moinul Islam | AI Researcher & Developer",
+    "siteTitle": "Md. Moinul Islam | AI & Cyber Security Researcher",
     "copyrightYear": 2026,
-    "description": "Computer Science and Engineering graduate from Daffodil International University with research interests in Artificial Intelligence, Digital Health, and Trustworthy AI — including medical image analysis, federated learning, and explainable AI.",
-    "keywords": "Md. Moinul Islam, Artificial Intelligence, Digital Health, Trustworthy AI, Medical AI, Computer Vision, Natural Language Processing, Federated Learning, Explainable AI, Health Informatics, Data Privacy, AI Governance, Machine Learning, Deep Learning"
+    "description": "Computer Science and Engineering graduate from Daffodil International University and Research Associate & Coordinator at HIRL, with research interests in Cyber Security, Artificial Intelligence, Digital Health, and Trustworthy AI, including IoT intrusion detection, federated learning, and data privacy.",
+    "keywords": "Md. Moinul Islam, Cyber Security, Cybersecurity, Artificial Intelligence, Digital Health, Trustworthy AI, IoT Security, Intrusion Detection, SALIENT-IDS, Data Privacy, AI Governance, Federated Learning, Explainable AI, Machine Learning, Deep Learning, Medical AI, Medical Image Analysis, Computer Vision, Natural Language Processing, Health Informatics, Green Computing"
   },
   "profile": {
     "displayName": "Md. Moinul Islam",
-    "title": "AI Researcher & Developer",
+    "title": "AI & Cyber Security Researcher",
     "location": "Dhaka, Bangladesh",
     "address": "Block E, Road: 9, Section: 1, Mirpur, Dhaka-1216",
     "phone": "+8801812089547",
     "photo": {
       "src": "./Moinul.webp",
-      "alt": "Md. Moinul Islam - AI Researcher"
+      "alt": "Md. Moinul Islam - AI and Cyber Security Researcher"
     },
     "bioParagraphs": [
-      "I am a Computer Science and Engineering graduate from <a href=\"https://daffodilvarsity.edu.bd/\" target=\"_blank\">Daffodil International University</a> with research interests in <strong>Artificial Intelligence</strong>, <strong>Digital Health</strong>, and <strong>Trustworthy AI</strong>. My expertise spans Machine Learning, Natural Language Processing, Computer Vision, Human–Computer Interaction, Data Mining, Data Management, Health Information Systems, Information Systems, Computer Security, Data Privacy, and AI Governance.",
+      "I am a Computer Science and Engineering graduate from <a href=\"https://daffodilvarsity.edu.bd/\" target=\"_blank\" rel=\"noopener noreferrer\">Daffodil International University</a> with research interests in <strong>Cyber Security</strong>, <strong>Artificial Intelligence</strong>, <strong>Digital Health</strong>, and <strong>Trustworthy AI</strong>. I graduated with a <strong>CGPA of 3.91/4.00</strong>, ranking <strong>9th among 507 students</strong>. My expertise encompasses Machine Learning, Natural Language Processing, Computer Vision, Human–Computer Interaction, Data Mining, Data Management, Health Information Systems, Cyber Security, Data Privacy, and AI Governance.",
       "As a <strong>Research Associate & Coordinator</strong> at the <strong>Health Informatics Research Lab (HIRL)</strong>, I contribute to AI-driven healthcare research, project coordination, and researcher mentorship. I also worked as a <strong>Generative AI Intern</strong> at Metademy LLC, USA, developing Large Language Model (LLM)-based applications and AI agents.",
-      "My research focuses on building <strong>intelligent, privacy-preserving, and clinically interpretable AI systems</strong> for healthcare and digital health applications. I strongly believe in the importance of outreach in academia and actively mentor junior researchers, organize research workshops, and lead collaborative research programs."
+      "My research focuses on developing <strong>intelligent, secure, privacy-preserving, and interpretable AI systems</strong> for healthcare, digital health, and cybersecurity applications, including IoT intrusion detection and privacy-preserving federated learning. My broader objective is to advance secure, resilient, and trustworthy digital infrastructures. I also actively mentor junior researchers, organize research workshops, and support collaborative academic research."
     ],
     "highlights": [
       {
         "icon": "fas fa-flask",
-        "number": "4",
-        "label": "Research Projects",
-        "suffix": "+"
+        "number": "7",
+        "label": "Ongoing Research Projects",
+        "suffix": ""
       },
       {
         "icon": "fas fa-award",
-        "number": "9",
+        "number": "10",
         "label": "Awards & Honors",
-        "suffix": "+"
+        "suffix": ""
       },
       {
         "icon": "fas fa-certificate",
-        "number": "12",
-        "label": "Certifications",
-        "suffix": "+"
+        "number": "10",
+        "label": "Certificates & Training",
+        "suffix": ""
       },
       {
         "icon": "fas fa-users",
@@ -150,8 +150,8 @@
       "location": "Dhaka, Bangladesh",
       "startDate": "Fall 2025",
       "endDate": "Summer 2026",
-      "current": true,
-      "description": "Working under the supervision of Dr. S. M. Aminul Haque, assisting in academic activities.",
+      "current": false,
+      "description": "Assisted in preparing and delivering undergraduate CSE course materials and providing student consultations under the supervision of Dr. S. M. Aminul Haque.",
       "achievements": [
         "Supporting course instruction and student mentorship",
         "Assisting in curriculum development"
@@ -166,8 +166,8 @@
       "location": "Health Informatics Research Lab (HIRL)",
       "startDate": "Spring 2026",
       "endDate": "Summer 2026",
-      "current": true,
-      "description": "Conducted hands-on Python and Data Science training sessions through practical sessions and guided exercises.",
+      "current": false,
+      "description": "Conducted hands-on Python and Data Science training through practical sessions and guided exercises.",
       "achievements": [
         "Taught 50+ students Python and Data Science fundamentals",
         "Developed course modules and practical exercises"
@@ -217,7 +217,7 @@
       "startDate": "January 2025",
       "endDate": "February 2026",
       "current": false,
-      "description": "Assisted in AI and health informatics research projects, including data analysis, experimentation, and model development.",
+      "description": "Contributed to data preprocessing, model development, and experimental evaluation for AI-in-healthcare projects at HIRL.",
       "achievements": [
         "Conducted experiments on medical imaging datasets",
         "Developed deep learning models for disease classification",
@@ -252,7 +252,7 @@
       "endYear": "2026",
       "cgpa": "3.91",
       "scale": "4.00",
-      "description": "Research Interests: Artificial Intelligence, Health Informatics, Machine Learning, Federated Learning, Explainable AI",
+      "description": "Graduated on 27 July 2026 with an academic rank of 9th out of 507 students. Undergraduate thesis (6 credits, September 2025 – August 2026): “Beat by Beat Lead Aware ECG Segmentation and Multi Class Cardiac Disease Classification Using the PTB Diagnostic Database.” Supervisor: Dr. Md. Zahid Hasan, Professor & Director, HIRL. Research interests: Cyber Security, Artificial Intelligence, Digital Health, Trustworthy AI, IoT Intrusion Detection, Data Privacy, Federated Learning, and Explainable AI.",
       "icon": "fas fa-university",
       "courses": [
         "Machine Learning",
@@ -373,8 +373,28 @@
         "icon": "fab fa-aws"
       },
       {
-        "name": "Linux",
+        "name": "Linux (Server Management & Security)",
         "icon": "fab fa-linux"
+      },
+      {
+        "name": "PyTorch",
+        "icon": "fas fa-brain"
+      },
+      {
+        "name": "TensorFlow",
+        "icon": "fas fa-project-diagram"
+      },
+      {
+        "name": "Scikit-learn",
+        "icon": "fas fa-cogs"
+      },
+      {
+        "name": "Pandas",
+        "icon": "fas fa-table"
+      },
+      {
+        "name": "NumPy",
+        "icon": "fas fa-calculator"
       }
     ],
     "visualization": [
@@ -447,6 +467,16 @@
       "subsectionTitle": "Research in Progress",
       "papers": [
         {
+          "id": "salient-ids",
+          "title": "SALIENT-IDS: A Data-Centric Framework for Leakage-Aware and Resource-Efficient IoT Intrusion Detection",
+          "authorsHtml": "",
+          "venueHtml": "<i class=\"fas fa-flask\" aria-hidden=\"true\"></i> Research in Progress · 2026",
+          "thumbnail": "",
+          "links": [],
+          "abstractHtml": "This research investigates a data-centric approach to IoT intrusion detection, emphasizing leakage-aware experimental evaluation and resource-efficient security models.",
+          "bibtex": ""
+        },
+        {
           "id": "ecg-segmentation",
           "title": "Beat-by-Beat, Lead-aware ECG Segmentation and Subject-independent Myocardial Infarction Detection",
           "authorsHtml": "",
@@ -495,6 +525,16 @@
           "links": [],
           "abstractHtml": "CoughScreen-BD is an ongoing project developing a non-invasive acoustic deep learning framework for respiratory health screening from cough sounds. The work targets low-cost, accessible screening suited to resource-constrained clinical settings.",
           "bibtex": ""
+        },
+        {
+          "id": "green-computing-slr",
+          "title": "Green Computing Across Hardware, Software, Architectures, Applications, Metrics, and Reproducibility: A Systematic Literature Review",
+          "authorsHtml": "",
+          "venueHtml": "<i class=\"fas fa-flask\" aria-hidden=\"true\"></i> Research in Progress · 2026",
+          "thumbnail": "",
+          "links": [],
+          "abstractHtml": "An ongoing systematic literature review of green computing across hardware, software, computing architectures, applications, evaluation metrics, and reproducibility.",
+          "bibtex": ""
         }
       ]
     }
@@ -539,6 +579,12 @@
     }
   ],
   "awards": [
+    {
+      "title": "Judge and Problem Setter",
+      "organization": "AI Dev Fest 2026 (Prompt Battle Contest), Daffodil International University CPC Club",
+      "date": "October 2026",
+      "icon": "fas fa-gavel"
+    },
     {
       "title": "Judge and Problem Setter",
       "organization": "Prompt Battle Fall 25, Daffodil International University CPC Club",
@@ -665,7 +711,7 @@
     },
     {
       "name": "English",
-      "level": "Fluent in Reading, Listening, and Writing; Conversational in Speaking",
+      "level": "Self-assessed: Fluent in Reading, Listening, and Writing; Conversational in Speaking. Formal English Proficiency Test Planned.",
       "proficiency": 90,
       "skills": {
         "reading": "Fluent",
