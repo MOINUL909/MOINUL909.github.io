@@ -9,14 +9,14 @@
     "displayName": "Md. Moinul Islam",
     "title": "AI & Cyber Security Researcher",
     "location": "Dhaka, Bangladesh",
-    "address": "Block E, Road: 9, Section: 1, Mirpur, Dhaka-1216",
+    "address": "Mirpur, Dhaka-1216, Bangladesh",
     "phone": "+8801812089547",
     "photo": {
       "src": "./Moinul.webp",
       "alt": "Md. Moinul Islam - AI and Cyber Security Researcher"
     },
     "bioParagraphs": [
-      "I am a Computer Science and Engineering graduate from <a href=\"https://daffodilvarsity.edu.bd/\" target=\"_blank\" rel=\"noopener noreferrer\">Daffodil International University</a> with research interests in <strong>Cyber Security</strong>, <strong>Artificial Intelligence</strong>, <strong>Digital Health</strong>, and <strong>Trustworthy AI</strong>. I graduated with a <strong>CGPA of 3.91/4.00</strong>, ranking <strong>9th among 507 students</strong>. My expertise encompasses Machine Learning, Natural Language Processing, Computer Vision, Human–Computer Interaction, Data Mining, Data Management, Health Information Systems, Cyber Security, Data Privacy, and AI Governance.",
+      "I am a Computer Science and Engineering graduate from <a href=\"https://daffodilvarsity.edu.bd/\" target=\"_blank\" rel=\"noopener noreferrer\">Daffodil International University</a> with research interests in <strong>Cyber Security</strong>, <strong>Artificial Intelligence</strong>, <strong>Digital Health</strong>, and <strong>Trustworthy AI</strong>. My expertise encompasses Machine Learning, Natural Language Processing, Computer Vision, Human–Computer Interaction, Data Mining, Data Management, Health Information Systems, Cyber Security, Data Privacy, and AI Governance.",
       "As a <strong>Research Associate & Coordinator</strong> at the <strong>Health Informatics Research Lab (HIRL)</strong>, I contribute to AI-driven healthcare research, project coordination, and researcher mentorship. I also worked as a <strong>Generative AI Intern</strong> at Metademy LLC, USA, developing Large Language Model (LLM)-based applications and AI agents.",
       "My research focuses on developing <strong>intelligent, secure, privacy-preserving, and interpretable AI systems</strong> for healthcare, digital health, and cybersecurity applications, including IoT intrusion detection and privacy-preserving federated learning. My broader objective is to advance secure, resilient, and trustworthy digital infrastructures. I also actively mentor junior researchers, organize research workshops, and support collaborative academic research."
     ],
@@ -25,19 +25,19 @@
         "icon": "fas fa-flask",
         "number": "7",
         "label": "Ongoing Research Projects",
-        "suffix": ""
+        "suffix": "+"
       },
       {
         "icon": "fas fa-award",
         "number": "10",
         "label": "Awards & Honors",
-        "suffix": ""
+        "suffix": "+"
       },
       {
         "icon": "fas fa-certificate",
         "number": "10",
         "label": "Certificates & Training",
-        "suffix": ""
+        "suffix": "+"
       },
       {
         "icon": "fas fa-users",
@@ -151,7 +151,7 @@
       "startDate": "Fall 2025",
       "endDate": "Summer 2026",
       "current": false,
-      "description": "Assisted in preparing and delivering undergraduate CSE course materials and providing student consultations under the supervision of Dr. S. M. Aminul Haque.",
+      "description": "Assisted in preparing and delivering undergraduate CSE course materials and providing student consultations under supervision.",
       "achievements": [
         "Supporting course instruction and student mentorship",
         "Assisting in curriculum development"
@@ -169,7 +169,7 @@
       "current": false,
       "description": "Conducted hands-on Python and Data Science training through practical sessions and guided exercises.",
       "achievements": [
-        "Taught 50+ students Python and Data Science fundamentals",
+        "Taught 150+ students Python and Data Science fundamentals",
         "Developed course modules and practical exercises"
       ],
       "icon": "fab fa-python",
@@ -252,15 +252,31 @@
       "endYear": "2026",
       "cgpa": "3.91",
       "scale": "4.00",
-      "description": "Graduated on 27 July 2026 with an academic rank of 9th out of 507 students. Undergraduate thesis (6 credits, September 2025 – August 2026): “Beat by Beat Lead Aware ECG Segmentation and Multi Class Cardiac Disease Classification Using the PTB Diagnostic Database.” Supervisor: Dr. Md. Zahid Hasan, Professor & Director, HIRL. Research interests: Cyber Security, Artificial Intelligence, Digital Health, Trustworthy AI, IoT Intrusion Detection, Data Privacy, Federated Learning, and Explainable AI.",
+      "description": "Completed a four-year B.Sc. in Computer Science & Engineering (148 credits), graduating on 27 July 2026. Academic training covers information security, computer networks, IoT, operating systems, artificial intelligence, and data science. Research interests include Cyber Security, AI-driven Intrusion Detection, IoT Security, Data Privacy, Digital Health, Federated Learning, and Trustworthy AI.",
       "icon": "fas fa-university",
       "courses": [
-        "Machine Learning",
-        "Deep Learning",
-        "Computer Vision",
-        "Data Structures & Algorithms",
-        "Database Management Systems",
-        "Software Engineering"
+         "Information Security",
+      "Computer Networks",
+      "Computer Networks Lab",
+      "Data Communication",
+      "Embedded Systems and IoT",
+      "Operating Systems",
+      "Operating Systems Lab",
+      "Data Mining and Machine Learning",
+      "Data Mining and Machine Learning Lab",
+      "Artificial Intelligence",
+      "Natural Language Processing",
+      "Introduction to Data Science",
+      "Database Management System",
+      "Programming and Problem Solving",
+      "Object Oriented Programming",
+      "Data Structure",
+      "Algorithms",
+      "Discrete Mathematics",
+      "Computer Architecture and Organization",
+      "Software Engineering",
+      "Web Engineering",
+      "Statistics and Probability"
       ]
     },
     {
@@ -273,6 +289,15 @@
       "scale": "5.00",
       "description": "Science Background",
       "icon": "fas fa-school"
+        "courses": [
+         "Physics",
+        "Chemistry",
+        "Biology",
+        "Higher Mathematics",
+        "Information & Communication Technology",
+        "English",
+        "Bangla"
+      ]
     },
     {
       "degree": "Secondary School Certificate (SSC), Science",
@@ -284,153 +309,54 @@
       "scale": "5.00",
       "description": "Science Background",
       "icon": "fas fa-school"
+       "courses": [
+        "Mathematics",
+        "Higher Mathematics",
+        "Physics",
+        "Chemistry",
+        "Biology",
+        "Information & Communication Technology",
+        "English",
+        "Bangla",
+        "Bangladesh and Global Studies",
+        "Islam & Moral Education"
+      ]
     }
   ],
-  "skills": {
-    "programming": [
+        },
       {
-        "name": "Python",
-        "level": 90,
-        "icon": "fab fa-python",
-        "color": "#3776AB"
-      },
-      {
-        "name": "Java",
-        "level": 75,
-        "icon": "fab fa-java",
-        "color": "#007396"
-      },
-      {
-        "name": "C/C++",
-        "level": 70,
-        "icon": "fas fa-code",
-        "color": "#00599C"
-      },
-      {
-        "name": "Dart",
-        "level": 65,
-        "icon": "fas fa-mobile-alt",
-        "color": "#0175C2"
-      },
-      {
-        "name": "MySQL",
-        "level": 75,
-        "icon": "fas fa-database",
-        "color": "#4479A1"
-      }
-    ],
-    "aiml": [
-      {
-        "name": "Machine Learning",
-        "level": 85,
-        "icon": "fas fa-brain"
-      },
-      {
-        "name": "Deep Learning",
-        "level": 85,
-        "icon": "fas fa-project-diagram"
-      },
-      {
-        "name": "LLMs",
-        "level": 75,
-        "icon": "fas fa-comment-dots"
-      },
-      {
-        "name": "Generative AI",
-        "level": 75,
-        "icon": "fas fa-magic"
-      },
-      {
-        "name": "Federated Learning",
-        "level": 80,
-        "icon": "fas fa-network-wired"
-      },
-      {
-        "name": "Vision Transformers",
-        "level": 80,
-        "icon": "fas fa-eye"
-      }
-    ],
-    "tools": [
-      {
-        "name": "Anaconda",
-        "icon": "fas fa-snake"
-      },
-      {
-        "name": "Jupyter Notebook",
-        "icon": "fas fa-book"
-      },
-      {
-        "name": "Google Colab",
-        "icon": "fab fa-google"
-      },
-      {
-        "name": "Kaggle",
-        "icon": "fab fa-kaggle"
-      },
-      {
-        "name": "AWS",
-        "icon": "fab fa-aws"
-      },
-      {
-        "name": "Linux (Server Management & Security)",
+        "name": "Linux Server Management & Security (Training)",
         "icon": "fab fa-linux"
       },
       {
-        "name": "PyTorch",
-        "icon": "fas fa-brain"
-      },
-      {
-        "name": "TensorFlow",
-        "icon": "fas fa-project-diagram"
-      },
-      {
-        "name": "Scikit-learn",
-        "icon": "fas fa-cogs"
-      },
-      {
-        "name": "Pandas",
-        "icon": "fas fa-table"
-      },
-      {
-        "name": "NumPy",
-        "icon": "fas fa-calculator"
+        "name": "Leakage-Aware Model Evaluation (Research)",
+        "icon": "fas fa-search"
       }
     ],
-    "visualization": [
+    "research": [
       {
-        "name": "Matplotlib",
-        "icon": "fas fa-chart-bar"
+        "name": "Experimental Design & Reproducibility",
+        "icon": "fas fa-flask"
       },
       {
-        "name": "Seaborn",
-        "icon": "fas fa-chart-area"
-      },
-      {
-        "name": "Plotly",
+        "name": "Statistical Analysis & Model Evaluation",
         "icon": "fas fa-chart-line"
-      }
-    ],
-    "soft": [
-      {
-        "name": "Leadership",
-        "icon": "fas fa-users-cog"
       },
       {
-        "name": "Critical Thinking",
-        "icon": "fas fa-brain"
+        "name": "Cross-Validation & Ablation Studies",
+        "icon": "fas fa-check-double"
       },
       {
-        "name": "Emotional Intelligence",
-        "icon": "fas fa-heart"
+        "name": "Data Preprocessing & Feature Engineering",
+        "icon": "fas fa-database"
       },
       {
-        "name": "Project Management",
-        "icon": "fas fa-tasks"
+        "name": "Medical Image & Signal Analysis",
+        "icon": "fas fa-heartbeat"
       },
       {
-        "name": "Effective Communication",
-        "icon": "fas fa-comments"
+        "name": "Academic Writing & Research Coordination",
+        "icon": "fas fa-book-open"
       }
     ]
   },
